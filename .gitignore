@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Large generated data files (regenerate with pipeline scripts)
+data/ageb_urban_with_imu.geojson
+public/ageb_marginalization.pmtiles
+
+# Raw INEGI shapefiles (too large for git — download separately)
+data/MG_2020_Integrado/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+.uv/
